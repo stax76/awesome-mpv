@@ -180,6 +180,7 @@ into popular sections, like Subtitles etc.
 - [excessive-history](https://gist.github.com/Abject-Web/3f4f0e85dad73303b9dd1ef1f55c3147) - Excessive played media logger. Logs file name, time, and which parts were played. Will generate a `history.txt` in the mpv config folder. Only tested on Windows.
 - [history-bookmark](https://github.com/yuukidach/mpv-scripts) - Create a history file to store the episode we watched last time. And let us easily jump to the video we watched last time.
 - [recent](https://github.com/hacel/recent) - Recently (history) played menu.
+- [recent.mpv](https://codeberg.org/Frestein/recent.mpv) - Enhanced recently played and watch-later menus for mpv, with uosc integration.
 - [recent-menu](https://github.com/natural-harmonia-gropius/recent-menu) - Recently (history) played menu integrated with uosc.
 - [memo](https://github.com/po5/memo) - A recent files/history menu for mpv with optional uosc integration.
 - [plugin-bookmark](https://github.com/yozorayuki/mpv-plugin-bookmark) - Record your playing history for each folder.
