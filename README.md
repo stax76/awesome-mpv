@@ -470,6 +470,7 @@ into popular sections, like Subtitles etc.
 - [autospeedwin](https://github.com/kevinlekiller/mpv_scripts/tree/master/autospeedwin) - Adjusts the display refresh rate and video speed for almost 1:1 playback (Windows).
 - [gpufreq](https://github.com/CounterPillow/mpv-gpufreq) - Displays the current and maximum GPU frequency as an osd message.
 - [mvtools-script](https://github.com/maoiscat/mpv-mvtools-script) - vapoursynth-mvtools script.
+- [mpv-apple-memc](https://github.com/kailiu42/mpv-apple-memc) - Real-time hardware-accelerated motion interpolation (MEMC) for mpv on Apple Silicon Macs using VideoToolbox LLFI (<=1080p) and Metal Compute Shaders (4K 10-bit).
 - [store-shaders](https://github.com/butterw/bShaders/blob/master/mpv/settings/scripts/store-shaders.js) - Store current glsl-shaders config on first run, this config will then be restored by subsequent calls.
 - [switch-shader](https://github.com/butterw/bShaders/blob/master/mpv/settings/scripts/switch-shader.js) - Provides a switch to disable/restore shaders and vf filters.
 - [xrandr](https://gitlab.com/lvml/mpv-plugin-xrandr) - Automatically sets the display refresh rate to the one best suitable for the video played
