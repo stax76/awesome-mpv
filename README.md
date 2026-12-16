@@ -670,6 +670,7 @@ into popular sections, like Subtitles etc.
 - [play-with-mpv](https://github.com/Thann/play-with-mpv) - Chrome extension for playing URLs in mpv, based on JavaScript/Python/Web.
 - [qtube](https://github.com/hdb/qtube) - Linux YouTube frontend, based on Python/QT.
 - [TubiTui](https://codeberg.org/777/TubiTui) - Cross-platform YouTube client based on Rust/TUI.
+- [GopherTube](https://github.com/KrishnaSSH/GopherTube) - Terminal YouTube client with search and thumbnail previews, based on Go/TUI.
 - [DLNAmpvRenderer](https://github.com/PCigales/DLNAmpvRenderer) - Windows DLNA/UPnP renderer based on Python.
 - [Plaincast](https://github.com/aykevl/plaincast) - Unmaintained Linux server that acts like a lightweight/headless Chromecast that only includes YouTube, based on Golang.
 - [orion](https://github.com/alamminsalo/orion) - Unmaintained cross platform Twitch.tv client, based on C++/QT/QML.
