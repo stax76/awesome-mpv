@@ -658,6 +658,7 @@ into popular sections, like Subtitles etc.
 # Media Center
 
 - [Stremio](https://github.com/Stremio) - Cross-platform, based on C++/QT.
+- [Zerk Play](https://github.com/florinp93/Zerk-Play-2.0) - Emby and Jellyfin client for Windows, Linux and Android TV, uses mpv on Windows and Linux, based on Dart/Flutter.
 
 # Streaming Tools
 
